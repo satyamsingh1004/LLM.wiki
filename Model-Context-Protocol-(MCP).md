@@ -13,3 +13,9 @@
 
 ### Reference
 * https://modelcontextprotocol.io/introduction
+
+### General architecture
+* At its core, MCP follows a client-server architecture where a host application can connect to multiple servers
+
+![image](https://github.com/user-attachments/assets/53ff01cd-03ac-4eea-b297-6cbdeaf586e0)
+
