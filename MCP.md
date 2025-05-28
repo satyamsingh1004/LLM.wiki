@@ -1,6 +1,7 @@
 * The Model Context Protocol (MCP) is a standardized open-source framework, developed by Anthropic, that enables AI models like large language models (LLMs) to interact with external tools and data in a consistent, structured way. It essentially provides a universal connector for LLMs to interact with APIs, databases, and other business applications
 * MCP provides a common interface for AI models to access external resources, reducing the need for unique integrations for each tool
 * MCP follows a client-server model, where AI models (clients) send requests to external services (servers) that provide access to data and tools
+* the Model Context Protocol (MCP), a new standard for connecting AI assistants to the systems where data lives, including content repositories, business tools, and development environments.
 
 
 ### How it works
