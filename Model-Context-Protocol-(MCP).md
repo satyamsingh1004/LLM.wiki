@@ -9,3 +9,6 @@
 * An AI model (client) sends a request to an MCP server, specifying the desired action and any required parameters. 
 * The MCP server processes the request and returns the necessary information or data. 
 * The AI model can then use the returned information to perform the requested task or integrate with the external tool. 
+
+### Reference
+* https://modelcontextprotocol.io/introduction
