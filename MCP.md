@@ -2,6 +2,7 @@
 * MCP provides a common interface for AI models to access external resources, reducing the need for unique integrations for each tool
 * MCP follows a client-server model, where AI models (clients) send requests to external services (servers) that provide access to data and tools
 * the Model Context Protocol (MCP), a new standard for connecting AI assistants to the systems where data lives, including content repositories, business tools, and development environments.
+* Instead of maintaining separate connectors for each data source, developers can now build against a standard protocol.
 
 
 ### How it works
