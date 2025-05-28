@@ -1,0 +1,3 @@
+* the Model Context Protocol refers to the set of strategies, rules, and mechanisms an LLM employs to manage and utilize the information it has access to during a given interaction or sequence of interactions.
+* It's essentially how an LLM handles its "memory" or "understanding" of a conversation or a given input
+* In summary, the Model Context Protocol is the set of crucial design choices and mechanisms that allow Large Language Models to simulate a form of "memory" and "understanding" over extended interactions, addressing the fundamental limitation of their fixed context window and enabling them to be powerful tools for complex, multi-turn applications
